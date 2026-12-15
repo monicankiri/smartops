@@ -1,7 +1,7 @@
 // SmartOps starter configuration.
 // Replace this with the agency's real WhatsApp number in international format,
 // without "+" or spaces. Example for a Nigerian number: 2348012345678.
-const SMARTOPS_WHATSAPP_NUMBER = "2348000000000";
+const SMARTOPS_WHATSAPP_NUMBER = "2347059083946";
 
 function whatsappUrl(message) {
   return `https://wa.me/${SMARTOPS_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
